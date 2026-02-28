@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Random Banner</title>
+<style>
+body{margin:0;}
+img{
+  width:100%;
+  height:auto;
+  display:block;
+}
+</style>
+</head>
+<body>
+
+<img id="randomImage">
+
+<script>
+const images = [
+"https://taihei-soejima.com/works/a-portrait/#jp-carousel-100",
+"https://taihei-soejima.com/works/#jp-carousel-62",
+"https://taihei-soejima.com/works/a-portrait/#jp-carousel-99"
+];
+
+const random = Math.floor(Math.random()*images.length);
+document.getElementById("randomImage").src = images[random];
+</script>
+
+</body>
+</html>
